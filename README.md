@@ -22,7 +22,7 @@
 | `principles/risk-management.md` | Лимиты риска, R-метрики, масштабирование |
 | `principles/architecture.md` | Устройство бота, watchdog, инфраструктура |
 | `principles/execution.md` | Исполнение ордеров (по общепринятым практикам) |
-| `principles/exchanges.md` | Фьючерсы (по общепринятым практикам); различия бирж *(в работе)* |
+| `principles/exchanges.md` | Фьючерсы и различия бирж (по общепринятым практикам) |
 | `principles/state-and-recovery.md` | Состояние и восстановление после сбоев |
 | `principles/security.md` | Ключи, сервер, доступы |
 | `principles/ops-monitoring.md` | Ежедневная рутина и мониторинг |
