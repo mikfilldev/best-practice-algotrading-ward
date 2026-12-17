@@ -21,7 +21,7 @@
 | `principles/backtesting.md` | Идея, данные, бэктест, переход в live |
 | `principles/risk-management.md` | Лимиты риска, R-метрики, масштабирование |
 | `principles/architecture.md` | Устройство бота, watchdog, инфраструктура |
-| `principles/execution.md` | Исполнение ордеров *(в работе)* |
+| `principles/execution.md` | Исполнение ордеров (по общепринятым практикам) |
 | `principles/exchanges.md` | Особенности бирж, фьючерсов, арбитража *(в работе)* |
 | `principles/state-and-recovery.md` | Состояние и восстановление после сбоев *(в работе)* |
 | `principles/security.md` | Ключи, сервер, доступы |
