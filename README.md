@@ -23,7 +23,7 @@
 | `principles/architecture.md` | Устройство бота, watchdog, инфраструктура |
 | `principles/execution.md` | Исполнение ордеров (по общепринятым практикам) |
 | `principles/exchanges.md` | Фьючерсы (по общепринятым практикам); различия бирж *(в работе)* |
-| `principles/state-and-recovery.md` | Состояние и восстановление после сбоев *(в работе)* |
+| `principles/state-and-recovery.md` | Состояние и восстановление после сбоев |
 | `principles/security.md` | Ключи, сервер, доступы |
 | `principles/ops-monitoring.md` | Ежедневная рутина и мониторинг |
 | `lessons/` | Разборы реальных ошибок: ситуация → причина → правило |
